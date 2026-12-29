@@ -1,0 +1,10 @@
+key,compatible_skus,label_type,slots_per_sheet,cols,rows,size_in,w_pt,h_pt,gap_x_pt,left_override_pt,margin_left_pt,margin_right_pt,margin_top_pt,pad_pt,min_font_pt,max_font_pt,template_url
+compact,5160/8160/5260,Address,30,3,10,2⅝″ × 1″,189.0,72.0,9.0,,13.5,13.5,36.0,10.0,8.5,10.5,https://labelrows.com/templates/5160
+wide,5161/5261/5961/8161/8461,Wide Address (20-Up),20,2,10,4″ × 1″,288.0,72.0,13.55,12.0,12.0,10.45,36.0,15.0,8.5,11.0,https://labelrows.com/templates/5161
+medium,5162/8162/5262,Address (Medium),14,2,7,4″ × 1⅓″,288.0,96.0,13.5,,11.25,11.25,60.0,15.0,8.5,12.0,https://labelrows.com/templates/5162
+large,5163/8163/5263,Shipping,10,2,5,4″ × 2″,288.0,144.0,9.0,,13.5,13.5,36.0,15.0,8.5,15.0,https://labelrows.com/templates/5163
+shipping,5164/8164/5264,Shipping (6-Up),6,2,3,4″ × 3⅓″,288.0,240.0,13.5,,11.25,11.25,36.0,18.0,8.5,17.0,https://labelrows.com/templates/5164
+folder,5366,File Folder,30,2,15,3⁷⁄₁₆″ × ⅔″,247.5,48.0,45.0,,36.0,36.0,36.0,12.0,6.0,10.0,https://labelrows.com/templates/5366
+tallReturn,5195,Return Address (60-Up),60,4,15,1¾″ × ⅔″,126.0,48.0,21.6,,21.6,21.6,36.0,7.0,5.5,8.5,https://labelrows.com/templates/5195
+returns,5167/5267/5967/8167/8667/15667/18167/18667/48467,Return Address (80-Up),80,4,20,1¾″ × ½″,126.0,36.0,21.6,21.6,21.6,21.6,36.0,5.0,5.0,7.5,https://labelrows.com/templates/5167
+carton,5168,Large Shipping (4-Up),4,2,2,3½″ × 5″,252.0,360.0,36.0,,36.0,36.0,36.0,20.0,8.5,18.0,https://labelrows.com/templates/5168
